@@ -1,0 +1,1 @@
+Tijdens de ontwerp fase heb ik
