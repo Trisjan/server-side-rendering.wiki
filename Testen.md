@@ -1,0 +1,1 @@
+Ik heb samen met mijn groepje gezeten en we hebben samen naar elkaars sites gekeken. Daaruit zijn een paar issues ontstaan die [hier](https://github.com/Trisjan/server-side-rendering/issues) te vinden zijn.
